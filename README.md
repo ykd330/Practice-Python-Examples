@@ -42,7 +42,7 @@
             <td>Mutable Sequence Type 연산 정리<br> list, set Method</td>
         </tr>
         <tr>
-            <td><a href="https://github.com/ykd330/Practice-Python/blob/main/Python_%EC%9E%90%EC%8A%B5_%EB%AA%A8%EC%9D%8C.md" target="_blank" rel="noopener noreferrer"><strong>자습 코드 모음</strong></a></td>
+            <td><a href="https://github.com/ykd330/Practice-Python-Examples/blob/main/Python_%EC%9E%90%EC%8A%B5_%EB%AA%A8%EC%9D%8C.md" target="_blank" rel="noopener noreferrer"><strong>자습 코드 모음</strong></a></td>
             <td align="center">Python 자습 코드 모음</td>
         </tr>
     </tbody>
